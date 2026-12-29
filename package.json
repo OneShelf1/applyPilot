@@ -1,0 +1,12 @@
+{
+  "name": "applypilot",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "install:all": "npm ci --include=dev --prefix backend && npm ci --include=dev --prefix frontend",
+    "build": "npm run build --prefix backend && npm run build --prefix frontend"
+  }
+}
